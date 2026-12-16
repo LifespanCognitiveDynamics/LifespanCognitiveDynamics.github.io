@@ -4,6 +4,47 @@ output:
   distill::distill_article
 ---
 
+## End-of-year lunch
+
+14th of December:
+
+With Christmas just around the corner, it was time for our annual end-of-year lunch! We enjoyed a lovely afternoon together at In de Kazerne, wrapping up another great year.
+
+```{r, out.width = "80%", fig.align = 'center', echo = FALSE}
+knitr::include_graphics("images/news/christmas-lunch26.png")
+```
+
+---
+
+
+## Congratulations, Dr. Michel!
+
+6th of November:
+
+Lea successfully defended her PhD thesis, “Grey or white, does it matter? Integrating grey and white matter structural MRI metrics in developmental cognitive neuroscience”.
+
+During her layperson's talk, she not only shared insights into her scientific work but also highlighted her efforts in science outreach, networking, and sustainability.
+
+We can now officially call her Dr. Michel! Congratulations, Lea, on this amazing achievement!
+
+Curious to learn more? You can find her thesis [here](https://www.persoonlijkproefschrift.nl/digitale-publicaties/lea-michel/).
+
+```{r, out.width = "80%", fig.align = 'center', echo = FALSE}
+knitr::include_graphics("images/news/lea_dr1.jpg")
+```
+
+---
+
+## Welcome to our new lab members!
+
+21st of September:
+
+Our lab has some new additions! Lyza is joining us as a postdoctoral researcher and will be working together with Nick. We're also welcoming two new interns, Vivian and Noortje. Vivian will be working with Jessica, while Noortje will be working with Jordy.
+
+A warm welcome to all three! We're happy to have you on board.
+
+---
+
 ## Levante update 
 
 9th of July: 
