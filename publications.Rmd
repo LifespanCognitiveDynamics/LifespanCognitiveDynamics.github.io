@@ -25,6 +25,8 @@ Hofman, A. D., Kievit, R. A., Stevenson, C. E. , Molenaar, D., Visser, I., & van
 
 Judd, N., van Langen, J., Poggiali, D., Whitaker, K., Rhys Marshall, T., Allen, M., & Kievit, R. (Preprint). ggrain-a ggplot2 extension for raincloud plots. bioRxiv.
 
+van Langen, J., Aristodemou, M., & Kievit, R. (2026). Cognitive variability on stable ground:  A narrative review of cognitive fluctuation in childhood and adolescence and hands-on tutorial in quantifying (cognitive) variability. PsyArXiv. https://doi.org/10.31234/osf.io/5yqvk_v1
+
 McCormick, E. M., Borgeest, G. S., & Kievit, R. (Preprint). Interrupted mediation: A cautionary note on using derived metrics as intervening variables in path models. https://psyarxiv.com/48xj5/
 
 Mediano, P., Ikkala, A., Kievit, R. A., Jagannathan, S. R., Varley, T. F., Stamatakis, E. A., … & Bor, D. (Preprint). Fluctuations in Neural Complexity During Wakefulness Relate To Conscious Level and Cognition. bioRxiv. 
@@ -32,6 +34,7 @@ Mediano, P., Ikkala, A., Kievit, R. A., Jagannathan, S. R., Varley, T. F., Stama
 Milosavljevic, B., Torrance, C., Kievit, R., Darboe, S., Sanyang, L., McCann, S., ... & Team, T. B. P. (Preprint). Socioeconomic and health predictors of perinatal mental health in a rural area of The Gambia. OSF Preprints.
 
 Ott, V. L., van den Bergh, D., Boutin, B., van Doorn, J., Bartoš, F., Judd, N., ... & Wagenmakers, E. J. (Preprint). Informative Data Visualization with Raincloud Plots in JASP (No. gv3ph_v1). Center for Open Science.
+
 
 ## 2025
 
