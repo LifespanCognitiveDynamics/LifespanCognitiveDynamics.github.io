@@ -1,5 +1,22 @@
 [
   {
+    "path": "posts/2026-12-17-Writing_Retreat_2026/",
+    "title": "Writing Retreat 2026",
+    "description": {},
+    "author": [
+      {
+        "name": "Rafael Zampakas",
+        "url": {}
+      }
+    ],
+    "date": "2026-12-17",
+    "categories": [],
+    "contents": "\r\nLast May, we embarked on our annual adventure, the writing retreat! Following the wise saying “if it ain’t broke, don’t fix it”, we returned to our favourite location in Berg en Daal, surround by vineyards, for three days full of writing and fun activities.\r\n\r\n\r\n\r\nRogier opened the retreat with an overview of our past year, the good moments and the challenges we tackled while we navigated science together, as well as “#Slack Life”, the highly-anticipated fact collection from our communication platform, Slack. The ‘most messages sent’ victory podium consisted this year of Rogier (unsurprisingly, gold), Nick (silver), and Jessica (bronze). We then had a lively discussion about the direction we want our lab to go with regards to the rise of genAI, from which we recovered with a peaceful walk through the woods.\r\n\r\n\r\n\r\nThis hike was sufficient to make us starve and hence everyone jumped to help with preparing dinner once we came back, under the guidance of our chef, Rogier. The menu featured vegetarian and vegan lasagna, the leftovers of which were particularly honored throughout the rest of our retreat. We ate and left no crumbles. Which is also what happened at the group activity that followed.\r\n\r\n\r\n\r\nThe activity was a PowerPoint party, where everyone presented a few slides about their secret/niche topic, or personal obsessions passions. Rogier hit the ground running once again with a presentation about his favourite sea animal. In case you didn’t know what is the colour of sharks’ habitat, his jumper can give you a discreet clue. What followed was a journey through music, metros, rowing, actors, and side quests! Feline and Jessica confidently presented their own passion, only they had secretly swapped slides. We finally wrapped up the evening with some board-game gezeligheid.\r\nThe second day was perhaps our most productive one, with multiple writing sessions where we encouraged each other to stay focused and exchange feedback on reports, manuscripts, code, or anything we postponed for many weeks. What made our writing retreat unique this year, though, is that it was actually international, spreading across two countries! After enjoying a delicious lunch next to windmills, we got slightly lost in the endless Dutch grasslands (and surprisingly steep forests) and found ourselves with one foot in Germany! The goal is to go even further next year, but one “step” at a time.\r\n\r\n\r\n\r\n\r\n\r\n\r\n",
+    "preview": "posts/2026-12-17-Writing_Retreat_2026/lab_retreat_group2.jpg",
+    "last_modified": "2026-12-17T15:41:20+01:00",
+    "input_file": "Writing_Retreat_2026.knit.md"
+  },
+  {
     "path": "posts/2026-04-10-Sound_of_Science/",
     "title": "The Sound of Science",
     "description": "Testing how sound affects cognition at children's science festivals",
