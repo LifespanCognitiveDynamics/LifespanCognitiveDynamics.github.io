@@ -11,7 +11,7 @@ knitr::opts_chunk$set(echo = TRUE)
 
 ```{r, out.width = "100%", fig.align = 'center', echo=FALSE}
 
-knitr::include_graphics("images/people/The_Lab3.jpg")
+knitr::include_graphics("images/people/lab_retreat_group2.jpg")
 
 ```
 
@@ -76,43 +76,6 @@ Postdoctoral researcher
 I am a postdoctoral researcher at the Donders Institute and a Visiting Research Associate in the Department of Psychology at the University of Cambridge. My research focuses on how the first 1,000 days of life shape long-term health and development, with an emphasis on sensory and cognitive development.
 At the LCD Lab, I work on the global LEVANTE Project, examining cognitive variability in children and how early-life factors—from pregnancy onwards—shape developmental trajectories. I am also passionate about science communication and enjoy bringing research beyond the lab through public engagement. Outside of work, I enjoy sharing photos of my cat, collecting vinyl records, and travelling spontaneously.
 
----
-
-```{r, out.width = "40%", fig.align = 'center', echo=FALSE}
-
-knitr::include_graphics("images/people/AnnaBanaszkiewicz_C.png")
-```
-
-## Anna Banaszkiewicz
-
-Postdoctoral researcher
-
-<i class="fas fa-envelope"></i>[Anna.Banaszkiewicz@radboudumc.nl](Anna.Banaszkiewicz@radboudumc.nl)
-<i class="fas fa-envelope"></i>[a.banaszkiewicz@nencki.edu.pl](a.banaszkiewicz@nencki.edu.pl)
-<i class="ai ai-google-scholar"></i>[google scholar](https://scholar.google.pl/citations?user=ocUfYqIAAAAJ&hl=pl&oi=ao)
-
-I am a postdoc at the Laboratory of Language Neurobiology at the Nencki Institute, Warsaw, Poland, where I investigate longitudinal relationships between cognition (language, attention and social skills) and brain development in neurodiverse children.
-During my research visit at the LCD lab I will conceptualize and apply a set of longitudinal structural equation models to our multivatiate behavioral and neuroimaging data. 
-In my free time I enjoy being out in nature climbing, hiking or cycling, as well as listening to music. 
-
----
-
-```{r, out.width = "40%", fig.align = 'center', echo=FALSE}
-
-knitr::include_graphics("images/people/leamichel_C.png")
-```
-
-## LÉA MICHEL
-
-PhD student
-
-<i class="fab fa-twitter"></i>[  @LeaCMichel](https://twitter.com/LeaCMichel)
-<i class="fas fa-envelope"></i>[  lea.michel@radboudumc.nl](lea.michel@radboudumc.nl)
-<i class="ai ai-google-scholar"></i>[  google scholar](https://scholar.google.com/citations?user=YazsGkMAAAAJ&hl=fr&oi=ao)
-<i class="ai ai-orcid"></i>[  ORCID](https://orcid.org/0000-0003-1529-573X)
-
-
-I am interested in the impact of genetics and the environment on children’s development. In particular, during this PhD, I will study how brain maturation (looking at white matter microstructure and grey matter morphology) underlies the development of cognitive ability in childhood. Before this PhD, I completed my master’s degree in cognitive science in Paris with a major in neuroscience. I also had the opportunity to do a gap year during my master training, visiting several labs abroad to train in neuroimaging analyses. In my spare time, I am the vice president of the French association Fédération Fresco and I am especially engaged in our project to create seven cognitive science forums in France in order to popularize cognitive science.
 
 ---
 
@@ -166,23 +129,6 @@ PhD student
 
 I am interested in understanding how humans differ in their language use, and more specifically how language and children’s individual differences are at play in language acquisition over development. To this end, I aim to investigate how children manage to acquire language at similar levels across time, what makes some children faster than other in language learning and how children differ with their past-selves over development. In my free time, I like baking, doing yoga, and travelling!
 
----
-
-```{r, out.width = "50%", fig.align = 'center', echo=FALSE}
-
-knitr::include_graphics("images/people/BobK_C.jpg")
-```
-
-## BOB KAPTEIJNS
-
-PhD Student
-
-<i class="fas fa-envelope"></i>[Bob.Kapteijns@ru.nl](Bob.Kapteijns@ru.nl)
-<i class="ai ai-google-scholar"></i>[  google scholar](https://scholar.google.nl/citations?user=__55KLYAAAAJ)
-<i class="ai ai-orcid"></i>[  ORCID](https://orcid.org/0000-0003-3019-8006)
-
-
-I’m a PhD student at the Behavioural Science Institute (BSI) at Radboud University, and an external member of the Lifespan Cognitive Dynamics Lab. I’m conducting a 5-wave longitudinal study, called the Radboud Early Academic Development Inquiry (the READI project, in short). In this project, we investigate children’s early cognitive, literacy and numeracy development throughout the earliest years of primary school. Specifically, I’m interested in learning more about the cognitive and home-related factors that are associated with individual differences in children’s reading and math development across early primary school. Next to this project, I’m also working on a project featuring diffusion-weighted MRI data, where we aim to investigate the relationships between cortical white matter, executive skills and early reading and math abilities in a large, atypical youth sample.
 
 ---
 
@@ -221,6 +167,70 @@ Research Assistant
 <i class="fas fa-envelope"></i>[  Larissa.Rosalia@radboudumc.nl](larissa.rosalia@radboudumc.nl)
 
 My interests center on children’s development, particularly psychobiological and cognitive processes. I am especially drawn to understanding how environmental factors shape these developmental pathways, and whether and how these influences contribute to both intra- and interindividual differences. Outside the lab, I love getting immersed in a good story, both through reading and watching films. I also enjoy traveling to explore new places, learn about different cultures, and relax.
+
+
+
+---
+
+# Lab Alumni
+
+---
+
+
+```{r, out.width = "40%", fig.align = 'center', echo=FALSE}
+
+knitr::include_graphics("images/people/AnnaBanaszkiewicz_C.png")
+```
+
+## Anna Banaszkiewicz
+
+Postdoctoral researcher
+
+<i class="fas fa-envelope"></i>[Anna.Banaszkiewicz@radboudumc.nl](Anna.Banaszkiewicz@radboudumc.nl)
+<i class="fas fa-envelope"></i>[a.banaszkiewicz@nencki.edu.pl](a.banaszkiewicz@nencki.edu.pl)
+<i class="ai ai-google-scholar"></i>[google scholar](https://scholar.google.pl/citations?user=ocUfYqIAAAAJ&hl=pl&oi=ao)
+
+I am a postdoc at the Laboratory of Language Neurobiology at the Nencki Institute, Warsaw, Poland, where I investigate longitudinal relationships between cognition (language, attention and social skills) and brain development in neurodiverse children.
+During my research visit at the LCD lab I will conceptualize and apply a set of longitudinal structural equation models to our multivatiate behavioral and neuroimaging data. 
+In my free time I enjoy being out in nature climbing, hiking or cycling, as well as listening to music. 
+
+---
+
+```{r, out.width = "40%", fig.align = 'center', echo=FALSE}
+
+knitr::include_graphics("images/people/leamichel_C.png")
+```
+
+## LÉA MICHEL
+
+PhD student
+
+<i class="fab fa-twitter"></i>[  @LeaCMichel](https://twitter.com/LeaCMichel)
+<i class="fas fa-envelope"></i>[  lea.michel@radboudumc.nl](lea.michel@radboudumc.nl)
+<i class="ai ai-google-scholar"></i>[  google scholar](https://scholar.google.com/citations?user=YazsGkMAAAAJ&hl=fr&oi=ao)
+<i class="ai ai-orcid"></i>[  ORCID](https://orcid.org/0000-0003-1529-573X)
+
+
+I am interested in the impact of genetics and the environment on children’s development. In particular, during this PhD, I will study how brain maturation (looking at white matter microstructure and grey matter morphology) underlies the development of cognitive ability in childhood. Before this PhD, I completed my master’s degree in cognitive science in Paris with a major in neuroscience. I also had the opportunity to do a gap year during my master training, visiting several labs abroad to train in neuroimaging analyses. In my spare time, I am the vice president of the French association Fédération Fresco and I am especially engaged in our project to create seven cognitive science forums in France in order to popularize cognitive science.
+
+
+---
+
+```{r, out.width = "50%", fig.align = 'center', echo=FALSE}
+
+knitr::include_graphics("images/people/BobK_C.jpg")
+```
+
+## BOB KAPTEIJNS
+
+PhD Student
+
+<i class="fas fa-envelope"></i>[Bob.Kapteijns@ru.nl](Bob.Kapteijns@ru.nl)
+<i class="ai ai-google-scholar"></i>[  google scholar](https://scholar.google.nl/citations?user=__55KLYAAAAJ)
+<i class="ai ai-orcid"></i>[  ORCID](https://orcid.org/0000-0003-3019-8006)
+
+
+I’m a PhD student at the Behavioural Science Institute (BSI) at Radboud University, and an external member of the Lifespan Cognitive Dynamics Lab. I’m conducting a 5-wave longitudinal study, called the Radboud Early Academic Development Inquiry (the READI project, in short). In this project, we investigate children’s early cognitive, literacy and numeracy development throughout the earliest years of primary school. Specifically, I’m interested in learning more about the cognitive and home-related factors that are associated with individual differences in children’s reading and math development across early primary school. Next to this project, I’m also working on a project featuring diffusion-weighted MRI data, where we aim to investigate the relationships between cortical white matter, executive skills and early reading and math abilities in a large, atypical youth sample.
 
 
 ---
@@ -320,10 +330,6 @@ Intern
 
 Hi, my name is Laurijn. I am currently a bachelor’s student in Biomedical Sciences at Radboud University. I am interested in the effects of environmental factors on development, particularly cognitive development, and I want to learn more about how and why cognitive abilities change throughout life. During my internship at the lab, I work within the CODEC team investigating primary school children’s cognitive performance and fluctuations. My internship focuses on the relationship between fatigue and cognitive performance and fluctuations using this dataset. In my free time, I enjoy reading, rowing, and travelling.
 
-
----
-
-# Lab Alumni
 
 ---
 
